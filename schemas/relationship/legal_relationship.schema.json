@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais3.local/schemas/relationship/legal_relationship.schema.json",
+  "title": "JPAIS 3.0 Legal Relationship Provenance Schema",
+  "type": "object",
+  "required": [
+    "relationship_id",
+    "source_node_id",
+    "target_node_id",
+    "relationship_type",
+    "provenance_status",
+    "evidence_document_id",
+    "evidence_passage_id",
+    "recorded_at"
+  ],
+  "properties": {
+    "relationship_id": { "type": "string" },
+    "source_node_id": { "type": "string" },
+    "target_node_id": { "type": "string" },
+    "relationship_type": {
+      "type": "string",
+      "enum": ["CITES", "AMENDS", "REPEALS", "SUPERSEDES", "INTERPRETS", "APPLIES", "DERIVES_FROM", "CONFLICTS_WITH"]
+    },
+    "provenance_status": { "type": "string", "enum": ["AI_PROPOSED", "HUMAN_VERIFIED", "REJECTED"] },
+    "evidence_document_id": { "type": "string" },
+    "evidence_passage_id": { "type": "string" },
+    "valid_from": { "type": ["string", "null"] },
+    "valid_to": { "type": ["string", "null"] },
+    "recorded_at": { "type": "string" },
+    "superseded_at": { "type": ["string", "null"] }
+  },
+  "additionalProperties": false
+}

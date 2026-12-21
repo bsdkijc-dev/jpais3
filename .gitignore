@@ -1,0 +1,30 @@
+# Secrets & Environment
+.env
+*.key
+*.pem
+credentials*.json
+
+# Non-public / restricted / confidential data
+data/staging/*
+data/quarantine/*
+data/source_vault/*
+!data/staging/.gitkeep
+!data/quarantine/.gitkeep
+!data/source_vault/.gitkeep
+
+# Local databases, logs, and backups
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.db
+logs/*
+backups/*
+!logs/.gitkeep
+!backups/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/

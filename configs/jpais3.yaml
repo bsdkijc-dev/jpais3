@@ -1,0 +1,37 @@
+project:
+  name: "JPAIS 3.0"
+  edition: "Sovereign Legal Memory Intelligence"
+  version: "0.1.0-bootstrap"
+  cost_policy: "zero_additional_cost"
+
+paths:
+  source_vault: "data/source_vault"
+  synthetic_data: "data/synthetic"
+  staging: "data/staging"
+  approved: "data/approved"
+  quarantine: "data/quarantine"
+  duckdb_catalog: "databases/jpais3_catalog.duckdb"
+
+databases:
+  qdrant:
+    url: "http://127.0.0.1:6333"
+    collection_prefix: "jpais3"
+    default_collection: "jpais3_passages_bge_m3_v1"
+    embedding_model: "bge-m3:latest"
+    vector_size: 1024
+  neo4j:
+    uri: "bolt://127.0.0.1:7687"
+    label_prefix: "JPAIS3"
+  ollama:
+    url: "http://127.0.0.1:11434"
+    generation_model: "qwen2.5:3b"
+    embedding_model: "bge-m3:latest"
+
+governance:
+  default_data_mode: "synthetic_only"
+  allowed_classifications:
+    - "public"
+    - "restricted"
+    - "confidential"
+  allow_effective_date_inference: false
+  require_human_approval_for_publication: true
