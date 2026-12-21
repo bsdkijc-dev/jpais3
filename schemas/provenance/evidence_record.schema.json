@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais3.local/schemas/provenance/evidence_record.schema.json",
+  "title": "JPAIS 3.0 Evidence Verification Provenance Schema",
+  "type": "object",
+  "required": [
+    "document_id",
+    "source_uri",
+    "passage_id",
+    "original_text",
+    "document_version",
+    "applicable_date",
+    "verification_status",
+    "claim_classification"
+  ],
+  "properties": {
+    "document_id": { "type": "string", "minLength": 3 },
+    "source_uri": { "type": "string", "minLength": 5 },
+    "passage_id": { "type": "string", "minLength": 1 },
+    "original_text": { "type": "string", "minLength": 1 },
+    "document_version": { "type": "string", "minLength": 1 },
+    "applicable_date": { "type": ["string", "null"] },
+    "verification_status": {
+      "type": "string",
+      "enum": ["synthetic_unverified", "ai_proposed", "human_verified", "rejected", "abstention"]
+    },
+    "claim_classification": {
+      "type": "string",
+      "enum": [
+        "directly_supported",
+        "analytical_inference",
+        "unverified_hypothesis",
+        "unsupported"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
