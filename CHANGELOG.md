@@ -17,3 +17,14 @@ All notable changes to JPAIS 3.0 are documented in this file.
 - **Milestone 4:** `docs/governance/DATA_GOVERNANCE_STANDARD.md` (P1–P5 principles, classification tiers, prompt-injection defense, synthetic-only default) and `ingestion/provenance/governance_guard.py`.
 - **Milestone 5:** `docs/architecture/LEGAL_ONTOLOGY_SPEC.md` (11 Neo4j node types & 8 provenance-tagged relationship types), `schemas/memory/memory_record.schema.json`, and `schemas/provenance/evidence_record.schema.json`.
 - **QA / Security:** `tests/security/test_governance_and_schemas.py` verifying cross-tier access denial, prompt-injection fencing, learned-memory non-authority, and all 4 JSON schemas.
+
+## [0.3.0-db-specs-temporal] - 2026-12-21
+
+### Added
+- **Milestone 6 (Spec):** `databases/qdrant/collection_spec_v1.json` (versioned collection locked to `bge-m3:latest`, 1024 dims, payload indexes).
+- **Milestone 7 (Spec):** `databases/neo4j/schema_constraints.cypher` (isolated `JPAIS3_*` unique constraints & indexes).
+- **Milestone 10:** `agents/temporal_agent/bitemporal.py` (valid-time vs. transaction-time bitemporal logic with zero effective-date inference).
+- **QA:** `tests/unit/test_evidence_and_temporal.py` validating Qdrant/Neo4j specs and bitemporal consistency rules.
+
+### Pending
+- **Milestone 9:** `agents/evidence_auditor/verifier.py` (file creation blocked by sandbox policy; add locally on Dell Precision 7540 against `schemas/provenance/evidence_record.schema.json`).

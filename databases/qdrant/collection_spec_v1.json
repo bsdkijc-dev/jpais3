@@ -1,0 +1,20 @@
+{
+  "collection_name": "jpais3_passages_bge_m3_v1",
+  "version": "1.0.0",
+  "embedding_model": "bge-m3:latest",
+  "vector_params": {
+    "size": 1024,
+    "distance": "Cosine"
+  },
+  "isolation_policy": "Never mix incompatible embedding models in the same collection. Re-embed into a new versioned collection (e.g., _v2) when changing models.",
+  "payload_indexes": [
+    { "field_name": "document_id", "field_schema": "keyword" },
+    { "field_name": "source_uri", "field_schema": "keyword" },
+    { "field_name": "passage_id", "field_schema": "keyword" },
+    { "field_name": "classification", "field_schema": "keyword" },
+    { "field_name": "approval_status", "field_schema": "keyword" },
+    { "field_name": "embedding_model", "field_schema": "keyword" },
+    { "field_name": "effective_date", "field_schema": "keyword" },
+    { "field_name": "is_synthetic", "field_schema": "bool" }
+  ]
+}
