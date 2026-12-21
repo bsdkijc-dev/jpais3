@@ -1,0 +1,63 @@
+{
+  "benchmark_version": "1.0.0-s0",
+  "generated_at": "2026-12-21T08:06:39.762592+00:00",
+  "corpus": "data/synthetic/synthetic_corpus.json",
+  "corpus_size": 3,
+  "measured_backends": {
+    "bm25_keyword": {
+      "status": "MEASURED",
+      "positive_queries": 3,
+      "hit_at_1": 1.0,
+      "mrr": 1.0,
+      "access_control_negative_pass": "1/1"
+    }
+  },
+  "pending_backends": {
+    "vector_rag_bge_m3": "PENDING_LOCAL_DOCKER (requires Qdrant + Ollama bge-m3)",
+    "hybrid_rag": "PENDING_LOCAL_DOCKER",
+    "graph_enhanced_neo4j": "PENDING_LOCAL_DOCKER (requires Neo4j Community)",
+    "memo_inspired_learned_memory": "PENDING_LOCAL_EXPERIMENT",
+    "combined_jpais_3": "PENDING_LOCAL_DOCKER"
+  },
+  "query_details": [
+    {
+      "query_id": "Q1",
+      "type": "positive_retrieval",
+      "expected_doc_id": "SYN-REG-2026-001",
+      "rank": 1,
+      "returned_ids": [
+        "SYN-REG-2026-001"
+      ],
+      "top_score": 4.804961
+    },
+    {
+      "query_id": "Q2",
+      "type": "positive_retrieval",
+      "expected_doc_id": "SYN-REG-2026-002",
+      "rank": 1,
+      "returned_ids": [
+        "SYN-REG-2026-002"
+      ],
+      "top_score": 8.768152
+    },
+    {
+      "query_id": "Q3",
+      "type": "positive_retrieval",
+      "expected_doc_id": "SYN-MEMO-2026-003",
+      "rank": 1,
+      "returned_ids": [
+        "SYN-MEMO-2026-003",
+        "SYN-REG-2026-002"
+      ],
+      "top_score": 7.097173
+    },
+    {
+      "query_id": "Q4",
+      "type": "access_control_negative",
+      "passed": true,
+      "returned_ids": [
+        "SYN-REG-2026-002"
+      ]
+    }
+  ]
+}

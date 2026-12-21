@@ -1,0 +1,41 @@
+[
+  {
+    "document_id": "SYN-REG-2026-001",
+    "document_version": "1.0.0",
+    "source_uri": "synthetic://jpais3/regulations/SYN-REG-2026-001",
+    "title": "Synthetic Regulation on Electronic Evidence Verification in Administrative Tribunals",
+    "classification": "public",
+    "verification_status": "synthetic_unverified",
+    "publication_date": "2026-03-10",
+    "effective_date": "2026-04-01",
+    "expiration_date": null,
+    "is_synthetic": true,
+    "text": "Article 1 (Synthetic): All digital filings submitted to the fictional Administrative Tribunal shall include a SHA-256 integrity digest. Article 2 (Synthetic): This regulation takes effect on 1 April 2026."
+  },
+  {
+    "document_id": "SYN-REG-2026-002",
+    "document_version": "1.0.0",
+    "source_uri": "synthetic://jpais3/regulations/SYN-REG-2026-002",
+    "title": "Synthetic Guideline on Temporal Legal Versioning (Effective Date Unspecified)",
+    "classification": "public",
+    "verification_status": "synthetic_unverified",
+    "publication_date": "2026-05-15",
+    "effective_date": null,
+    "expiration_date": null,
+    "is_synthetic": true,
+    "text": "Section 1 (Synthetic): Systems must never infer an effective date solely from a publication date when the text omits a commencement clause. Section 2 (Synthetic): This draft contains no stated effective date."
+  },
+  {
+    "document_id": "SYN-MEMO-2026-003",
+    "document_version": "1.0.0",
+    "source_uri": "synthetic://jpais3/restricted/SYN-MEMO-2026-003",
+    "title": "Synthetic Restricted Internal Review Memo on Draft Evidence Standards",
+    "classification": "restricted",
+    "verification_status": "synthetic_unverified",
+    "publication_date": "2026-06-01",
+    "effective_date": null,
+    "expiration_date": null,
+    "is_synthetic": true,
+    "text": "Note (Synthetic Restricted): AI-proposed legal graph edges must remain explicitly tagged as AI_PROPOSED until validated by a human legal reviewer."
+  }
+]

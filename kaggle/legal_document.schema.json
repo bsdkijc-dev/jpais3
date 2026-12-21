@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais3.local/schemas/document/legal_document.schema.json",
+  "title": "JPAIS 3.0 Legal Document Metadata Schema",
+  "type": "object",
+  "required": [
+    "document_id",
+    "document_version",
+    "source_uri",
+    "title",
+    "sha256_checksum",
+    "classification",
+    "verification_status",
+    "recorded_at",
+    "is_synthetic"
+  ],
+  "properties": {
+    "document_id": { "type": "string", "minLength": 3 },
+    "document_version": { "type": "string", "minLength": 1 },
+    "source_uri": { "type": "string", "minLength": 5 },
+    "title": { "type": "string", "minLength": 3 },
+    "sha256_checksum": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "byte_size": { "type": "integer", "minimum": 0 },
+    "classification": { "type": "string", "enum": ["public", "restricted", "confidential"] },
+    "verification_status": { "type": "string", "enum": ["synthetic_unverified", "human_verified", "quarantined"] },
+    "publication_date": { "type": ["string", "null"] },
+    "effective_date": { "type": ["string", "null"] },
+    "expiration_date": { "type": ["string", "null"] },
+    "recorded_at": { "type": "string" },
+    "is_synthetic": { "type": "boolean" }
+  },
+  "additionalProperties": false
+}

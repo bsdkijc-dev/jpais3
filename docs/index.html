@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JPAIS 3.0 — Sovereign Legal Memory Intelligence</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --ok: #34d399;
+      --warn: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      padding: 3rem 1.5rem 2rem;
+      max-width: 1040px;
+      margin: 0 auto;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      padding: 0.25rem 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: clamp(1.75rem, 3vw, 2.5rem); }
+    p.lead { color: var(--muted); max-width: 72ch; margin: 0; }
+    main { max-width: 1040px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+    h2 { font-size: 1.35rem; margin: 2.25rem 0 0.9rem; color: var(--text); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem 1.25rem;
+    }
+    .card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; color: var(--accent); }
+    .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      font-size: 0.92rem;
+    }
+    th, td { padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: rgba(15, 23, 42, 0.65); color: var(--muted); font-weight: 600; }
+    tr:last-child td { border-bottom: none; }
+    .ok { color: var(--ok); font-weight: 600; }
+    .warn { color: var(--warn); font-weight: 600; }
+    code {
+      background: rgba(15, 23, 42, 0.8);
+      padding: 0.12rem 0.35rem;
+      border-radius: 5px;
+      font-size: 0.88em;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="badge">v1.0.0-rc1 · Zero-Cost · Synthetic S0 Pilot</span>
+    <h1>JPAIS 3.0 — Sovereign Legal Memory Intelligence</h1>
+    <p class="lead">
+      A source-grounded, reproducible legal intelligence architecture enforcing
+      <strong>Source Authority &gt; Model Confidence</strong>, bitemporal integrity,
+      human governance, and zero mandatory paid APIs.
+    </p>
+  </header>
+
+  <main>
+    <h2>Four Independent Memory Systems</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Source Memory</h3>
+        <p>Immutable append-only vault with SHA-256 verification, duplicate detection, and <code>public</code>/<code>restricted</code>/<code>confidential</code> guards.</p>
+      </div>
+      <div class="card">
+        <h3>2. Structural Memory</h3>
+        <p>Neo4j knowledge graph (<code>JPAIS3_*</code> prefix) with 11 core nodes, 8 relationship types, and explicit <code>AI_PROPOSED</code> vs. <code>HUMAN_VERIFIED</code> separation.</p>
+      </div>
+      <div class="card">
+        <h3>3. Semantic Memory</h3>
+        <p>Versioned Qdrant collections (<code>jpais3_passages_bge_m3_v1</code>) locked to a single embedding model (<code>bge-m3:latest</code>, 1024 dims).</p>
+      </div>
+      <div class="card">
+        <h3>4. Learned Memory</h3>
+        <p>Experimental MeMo-inspired consolidation strictly flagged <code>is_authoritative: false</code> and rebuildable from approved sources.</p>
+      </div>
+    </div>
+
+    <h2>Measured Evaluation Results (Synthetic S0 Corpus, n = 3)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Backend</th>
+          <th>Status</th>
+          <th>Hit@1</th>
+          <th>MRR</th>
+          <th>Access-Control Negative Test</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>BM25 Keyword (<code>retrieval/keyword/bm25.py</code>)</td>
+          <td class="ok">MEASURED</td>
+          <td>1.0000 (3/3)</td>
+          <td>1.0000</td>
+          <td class="ok">1/1 PASS</td>
+        </tr>
+        <tr>
+          <td>Vector RAG (Qdrant + <code>bge-m3</code>)</td>
+          <td class="warn">PENDING_LOCAL_DOCKER</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Hybrid RAG (BM25 + Vector)</td>
+          <td class="warn">PENDING_LOCAL_DOCKER</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Graph-Enhanced (Neo4j Community)</td>
+          <td class="warn">PENDING_LOCAL_DOCKER</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>MeMo-Inspired Learned Memory</td>
+          <td class="warn">PENDING_LOCAL_EXPERIMENT</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Five Mandatory Governance Principles</h2>
+    <div class="grid">
+      <div class="card"><h3>P1 · Source Authority</h3><p>Checksums ground every source; model weights are never authoritative.</p></div>
+      <div class="card"><h3>P2 · Provenance</h3><p>7 mandatory traceability fields on every legal evidence record.</p></div>
+      <div class="card"><h3>P3 · Temporal Integrity</h3><p>Bitemporal valid time vs. transaction time; never infer effective dates.</p></div>
+      <div class="card"><h3>P4 · Human Validation</h3><p>AI-proposed edges and drafts require human approval before promotion.</p></div>
+      <div class="card"><h3>P5 · Controlled Publication</h3><p>No autonomous external uploads, pushes, or judicial decisions.</p></div>
+    </div>
+
+    <h2>Publication Readiness Checklist</h2>
+    <table>
+      <thead>
+        <tr><th>Target</th><th>Artifact</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>GitHub Repository</td><td><code>LICENSE</code>, <code>CITATION.cff</code>, <code>.github/workflows/ci.yml</code>, <code>README.md</code></td><td class="ok">Staged Locally</td></tr>
+        <tr><td>GitHub Pages (<code>main /docs</code>)</td><td><code>docs/index.html</code> (zero external dependencies)</td><td class="ok">Staged Locally</td></tr>
+        <tr><td>Kaggle Private Dataset</td><td><code>kaggle/dataset-metadata.json</code> (<code>isPrivate: true</code>, synthetic S0 only)</td><td class="ok">Staged Locally</td></tr>
+        <tr><td>Milestone 9 Verifier</td><td><code>agents/evidence_auditor/verifier.py</code></td><td class="warn">Pending Local Add</td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    JPAIS 3.0 · Sovereign Legal Memory Intelligence · MIT License · Synthetic S0 Pilot Data Only
+  </footer>
+</body>
+</html>

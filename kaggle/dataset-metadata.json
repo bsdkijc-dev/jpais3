@@ -1,0 +1,19 @@
+{
+  "title": "JPAIS 3.0 Sovereign Legal Memory Synthetic S0 Pilot",
+  "id": "judicialcollege/jpais-3-sovereign-legal-memory-s0",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "isPrivate": true,
+  "subtitle": "Synthetic S0 legal corpus, schemas, and measured BM25 baseline for JPAIS 3.0",
+  "description": "Purely synthetic (S0) legal intelligence pilot dataset for JPAIS 3.0 — Sovereign Legal Memory Intelligence. Contains zero non-public judicial records. Includes the 3-document synthetic corpus (testing SHA-256 provenance, unspecified effective dates, and restricted-tier access control), JSON schemas, and measured BM25 S0 benchmark output.",
+  "keywords": [
+    "law",
+    "legal",
+    "nlp",
+    "information-retrieval",
+    "synthetic-data"
+  ]
+}

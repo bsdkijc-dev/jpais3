@@ -28,3 +28,13 @@ All notable changes to JPAIS 3.0 are documented in this file.
 
 ### Pending
 - **Milestone 9:** `agents/evidence_auditor/verifier.py` (file creation blocked by sandbox policy; add locally on Dell Precision 7540 against `schemas/provenance/evidence_record.schema.json`).
+
+## [1.0.0-rc1] - 2026-12-21
+
+### Added
+- **Milestone 8:** `retrieval/keyword/bm25.py` (zero-dependency Okapi BM25 with classification filtering).
+- **Milestone 12:** `docs/architecture/AGENT_SPECIFICATIONS.md` (12 specialized agents, scopes, and human gates).
+- **Milestone 13:** `evaluation/benchmarks/run_eval.py` and measured `evaluation/reports/eval_report_s0.json` (BM25 Hit@1 = 1.0000, MRR = 1.0000, access-control negative = 1/1; Docker backends explicitly labeled `PENDING_LOCAL_DOCKER`).
+- **Milestone 14:** `docs/security/SECURITY_STANDARD.md`, `docs/deployment/DEPLOYMENT_GUIDE.md`, and `docs/index.html` (GitHub Pages portal).
+- **Publication Pack:** `LICENSE` (MIT), `CITATION.cff`, `.github/workflows/ci.yml`, `kaggle/dataset-metadata.json` (`isPrivate: true`).
+- **QA:** `tests/unit/test_bm25_and_eval.py`.
